@@ -1,0 +1,5 @@
+
+User-agent: *
+Allow: /
+
+Sitemap: https://my-portfolio-eta-one-56.vercel.app/sitemap.xml
